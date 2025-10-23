@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<dumps>
+  <platform name="win32A" char_bit="8" short_bit="16" int_bit="32" long_bit="32" long_long_bit="64" pointer_bit="32"/>
+  <rawtokens>
+    <file index="0" name="MCAL_Layer/compiler.h"/>
+    <tok fileIndex="0" linenr="1" column="1" str="/* x * File:   compiler.hx * Author: Ahmed.Elghafarx *x * Created on November 28, 2020, 9:44 PMx */"/>
+    <tok fileIndex="0" linenr="8" column="1" str="#"/>
+    <tok fileIndex="0" linenr="8" column="2" str="ifndef"/>
+    <tok fileIndex="0" linenr="8" column="9" str="COMPILER_H"/>
+    <tok fileIndex="0" linenr="9" column="1" str="#"/>
+    <tok fileIndex="0" linenr="9" column="2" str="define"/>
+    <tok fileIndex="0" linenr="9" column="9" str="COMPILER_H"/>
+    <tok fileIndex="0" linenr="11" column="1" str="#"/>
+    <tok fileIndex="0" linenr="11" column="2" str="include"/>
+    <tok fileIndex="0" linenr="11" column="10" str="&lt;xc.h&gt;"/>
+    <tok fileIndex="0" linenr="13" column="1" str="#"/>
+    <tok fileIndex="0" linenr="13" column="2" str="endif"/>
+    <tok fileIndex="0" linenr="13" column="8" str="/* COMPILER_H */"/>
+  </rawtokens>
+  <suppressions>
+  </suppressions>
+</dumps>
